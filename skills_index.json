@@ -1,0 +1,429 @@
+{
+  "schemaVersion": 1,
+  "name": "QA-Arsenals",
+  "skillCount": 50,
+  "categories": {
+    "foundation": [
+      "qa-context",
+      "qa-router",
+      "qa-start"
+    ],
+    "strategy": [
+      "exploratory-testing",
+      "risk-based-testing",
+      "test-planning",
+      "test-strategy"
+    ],
+    "automation": [
+      "api-testing",
+      "cypress-automation",
+      "integration-testing",
+      "mobile-testing",
+      "performance-testing",
+      "playwright-automation",
+      "unit-testing",
+      "visual-testing"
+    ],
+    "specialized": [
+      "accessibility-testing",
+      "analytics-testing",
+      "cross-browser-testing",
+      "database-testing",
+      "email-testing",
+      "payment-testing",
+      "security-testing"
+    ],
+    "ai-qa": [
+      "agentic-browser-testing",
+      "ai-test-generation",
+      "bug-reproduction",
+      "bug-triage",
+      "test-code-review",
+      "test-reliability"
+    ],
+    "infrastructure": [
+      "ci-cd-testing",
+      "contract-testing",
+      "service-virtualization",
+      "test-data-management",
+      "test-environments"
+    ],
+    "metrics": [
+      "coverage-analysis",
+      "quality-dashboards",
+      "quality-metrics"
+    ],
+    "process": [
+      "compliance-testing",
+      "defect-reporting",
+      "qa-onboarding",
+      "quality-postmortem",
+      "release-readiness",
+      "shift-left-testing",
+      "test-case-management",
+      "test-suite-curation"
+    ],
+    "production": [
+      "observability-testing",
+      "production-testing",
+      "synthetic-monitoring"
+    ],
+    "advanced": [
+      "ai-system-testing",
+      "chaos-testing",
+      "test-migration"
+    ]
+  },
+  "skills": [
+    {
+      "name": "qa-context",
+      "path": "skills/qa-context",
+      "description": "Builds an evidence-backed map of an existing product, its architecture, test assets, delivery workflow, and quality constraints when asked to understand a project, establish QA context, audit existing tests, or start work in an unfamiliar repository.",
+      "category": "foundation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "qa-router",
+      "path": "skills/qa-router",
+      "description": "Routes QA requests to the smallest useful sequence of quality skills based on intent, risk, project evidence, and dependencies when asked which testing skill to use, what tests are needed, how to handle a QA task, or how to split a multi-part quality request.",
+      "category": "foundation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "qa-start",
+      "path": "skills/qa-start",
+      "description": "Starts a QA engagement with a scoped charter, permission boundary, evidence baseline, and concrete next action when asked to start QA, begin testing a repository, plan a QA kickoff, or decide where to begin on an existing project.",
+      "category": "foundation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "exploratory-testing",
+      "path": "skills/exploratory-testing",
+      "description": "Designs, executes, and debriefs timeboxed exploratory test sessions using charters, heuristics, live observation, and evidence-rich notes when asked to explore a feature, investigate unknown behavior, complement scripted tests, or find risks beyond acceptance criteria.",
+      "category": "strategy",
+      "version": "1.0.0"
+    },
+    {
+      "name": "risk-based-testing",
+      "path": "skills/risk-based-testing",
+      "description": "Prioritizes testing by explicit likelihood, impact, uncertainty, and evidence so limited effort addresses the greatest user and business harm when asked for risk-based testing, regression prioritization, test scope reduction, or a risk register for a change or release.",
+      "category": "strategy",
+      "version": "1.0.0"
+    },
+    {
+      "name": "test-planning",
+      "path": "skills/test-planning",
+      "description": "Turns a defined feature, change set, or release into an executable test plan with scope, risk-prioritized scenarios, estimates, owners, environments, data, schedule, entry and exit criteria, and evidence tracking when asked to write a test plan, estimate QA effort, or coordinate release testing.",
+      "category": "strategy",
+      "version": "1.0.0"
+    },
+    {
+      "name": "test-strategy",
+      "path": "skills/test-strategy",
+      "description": "Creates a durable, risk-aligned test strategy that connects business quality goals to test levels, test types, ownership, environments, automation investment, and release evidence when asked for a testing strategy, quality strategy, test approach, or a reset of an existing QA process.",
+      "category": "strategy",
+      "version": "1.0.0"
+    },
+    {
+      "name": "api-testing",
+      "path": "skills/api-testing",
+      "description": "Designs and executes HTTP API checks for contracts, state transitions, authorization, errors, and data isolation. Use when asked for API testing, REST or GraphQL tests, endpoint validation, API regression coverage, or backend response verification.",
+      "category": "automation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "cypress-automation",
+      "path": "skills/cypress-automation",
+      "description": "Creates and repairs Cypress browser tests using explicit aliases, isolated sessions, stable selectors, and actionable artifacts. Use when asked to write Cypress specs, debug Cypress failures, configure end-to-end tests, or reduce Cypress flakiness.",
+      "category": "automation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "integration-testing",
+      "path": "skills/integration-testing",
+      "description": "Verifies real interactions across application modules, databases, messaging, and local infrastructure with controlled lifecycle and data. Use when asked for integration tests, repository or service-boundary tests, database wiring checks, or cross-component regression coverage.",
+      "category": "automation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "mobile-testing",
+      "path": "skills/mobile-testing",
+      "description": "Plans and automates Android and iOS app checks across installation, lifecycle, permissions, devices, and network conditions using the existing mobile stack. Use when asked for mobile testing, Appium or Maestro flows, emulator coverage, device tests, or mobile app regression.",
+      "category": "automation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "performance-testing",
+      "path": "skills/performance-testing",
+      "description": "Designs measurable load, stress, and endurance checks with realistic workloads, resource telemetry, thresholds, and isolated data. Use when asked for performance testing, k6 scripts, load or soak tests, latency baselines, scalability checks, or performance regressions.",
+      "category": "automation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "playwright-automation",
+      "path": "skills/playwright-automation",
+      "description": "Builds and maintains Playwright browser tests with resilient locators, isolated state, and trace-led diagnosis. Use when asked to write Playwright tests, automate a web UI, fix Playwright flakes, or add browser end-to-end coverage.",
+      "category": "automation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "unit-testing",
+      "path": "skills/unit-testing",
+      "description": "Builds fast, deterministic unit tests for business rules, boundaries, and failure behavior using the host project's runner and isolation style. Use when asked to write unit tests, improve function-level coverage, characterize pure logic, or debug a focused unit failure.",
+      "category": "automation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "visual-testing",
+      "path": "skills/visual-testing",
+      "description": "Implements and reviews deterministic visual regression checks with controlled rendering, meaningful diffs, and governed baselines. Use when asked for visual testing, screenshot comparisons, Playwright snapshots, UI regression images, or visual-diff triage.",
+      "category": "automation",
+      "version": "1.0.0"
+    },
+    {
+      "name": "accessibility-testing",
+      "path": "skills/accessibility-testing",
+      "description": "Audits web and mobile experiences with automated rules, keyboard paths, focus, screen readers, zoom, and reduced motion. Use when asked about accessibility, a11y, WCAG, axe audits, or inclusive UX regressions.",
+      "category": "specialized",
+      "version": "1.0.0"
+    },
+    {
+      "name": "analytics-testing",
+      "path": "skills/analytics-testing",
+      "description": "Validates analytics events, dataLayer payloads, pixels, consent state, and timing against a tracking plan. Use when asked to verify GA4 events, tag manager changes, pixels, analytics tracking, or conversion measurement.",
+      "category": "specialized",
+      "version": "1.0.0"
+    },
+    {
+      "name": "cross-browser-testing",
+      "path": "skills/cross-browser-testing",
+      "description": "Builds evidence-based browser and device matrices and diagnoses engine-specific behavior. Use when asked about cross-browser coverage, Safari or Firefox failures, Playwright projects, BrowserStack, Sauce Labs, or compatibility testing.",
+      "category": "specialized",
+      "version": "1.0.0"
+    },
+    {
+      "name": "database-testing",
+      "path": "skills/database-testing",
+      "description": "Validates database schema, constraints, transactions, migrations, rollback, and query behavior with controlled data. Use when asked about database testing, SQL regression, migration safety, data integrity, or query performance.",
+      "category": "specialized",
+      "version": "1.0.0"
+    },
+    {
+      "name": "email-testing",
+      "path": "skills/email-testing",
+      "description": "Tests signup, reset, magic-link, OTP, notification, and rendered email flows with controlled inboxes. Use when asked about email testing, Mailpit, Mailosaur, MailSlurp, reset links, deliverability flow, or email templates.",
+      "category": "specialized",
+      "version": "1.0.0"
+    },
+    {
+      "name": "payment-testing",
+      "path": "skills/payment-testing",
+      "description": "Validates checkout, authorization, decline, 3DS, capture, refund, webhook, and idempotency behavior against provider sandboxes with synthetic data. Use when asked about payment testing, Stripe sandbox checks, 3DS, PSP webhooks, or refund flows.",
+      "category": "specialized",
+      "version": "1.0.0"
+    },
+    {
+      "name": "security-testing",
+      "path": "skills/security-testing",
+      "description": "Plans and executes authorized, evidence-bound application security checks across code, dependencies, authentication, authorization, sessions, and inputs. Use when asked for security testing, OWASP review, DAST, SAST, or vulnerability validation.",
+      "category": "specialized",
+      "version": "1.0.0"
+    },
+    {
+      "name": "agentic-browser-testing",
+      "path": "skills/agentic-browser-testing",
+      "description": "Tests web journeys through observe-plan-act browser agents with scoped actions and auditable evidence when users say \"run an agentic browser test\", \"explore this flow with a browser agent\", or \"test indirect prompts in page content\".",
+      "category": "ai-qa",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ai-test-generation",
+      "path": "skills/ai-test-generation",
+      "description": "Generates reviewable tests from requirements, code changes, and observed behavior when users say \"generate tests from this diff\", \"turn acceptance criteria into test cases\", or \"add characterization tests\".",
+      "category": "ai-qa",
+      "version": "1.0.0"
+    },
+    {
+      "name": "bug-reproduction",
+      "path": "skills/bug-reproduction",
+      "description": "Reproduces and minimizes defects with controlled steps, environment evidence, and regression-ready oracles when users say \"reproduce this bug\", \"minimize these steps\", or \"prove this regression test fails before the fix\".",
+      "category": "ai-qa",
+      "version": "1.0.0"
+    },
+    {
+      "name": "bug-triage",
+      "path": "skills/bug-triage",
+      "description": "Triages incoming defects by evidence, impact, reproducibility, duplication, and ownership when users say \"triage this bug\", \"prioritize these failures\", or \"deduplicate the defect backlog\".",
+      "category": "ai-qa",
+      "version": "1.0.0"
+    },
+    {
+      "name": "test-code-review",
+      "path": "skills/test-code-review",
+      "description": "Reviews new and changed tests for oracle strength, correctness, isolation, maintainability, and execution evidence when users say \"review this test PR\", \"check these generated tests\", or \"assess test quality\".",
+      "category": "ai-qa",
+      "version": "1.0.0"
+    },
+    {
+      "name": "test-reliability",
+      "path": "skills/test-reliability",
+      "description": "Diagnoses and stabilizes flaky, slow, order-dependent, and environment-sensitive tests when users say \"fix this flaky test\", \"stabilize the suite\", or \"investigate intermittent CI failures\".",
+      "category": "ai-qa",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ci-cd-testing",
+      "path": "skills/ci-cd-testing",
+      "description": "Designs and repairs CI/CD test stages, gates, sharding, artifacts, and deployment checks when users say \"add tests to CI\", \"fix the pipeline test stage\", or \"make merge checks reliable\".",
+      "category": "infrastructure",
+      "version": "1.0.0"
+    },
+    {
+      "name": "contract-testing",
+      "path": "skills/contract-testing",
+      "description": "Establishes consumer-driven and schema-based contracts between services with reproducible provider states and deployment compatibility evidence. Use when asked for contract testing, Pact tests, consumer/provider verification, API compatibility, or schema-change checks.",
+      "category": "infrastructure",
+      "version": "1.0.0"
+    },
+    {
+      "name": "service-virtualization",
+      "path": "skills/service-virtualization",
+      "description": "Configures controlled virtual services for unavailable, costly, or fault-prone dependencies with explicit request matching and real-boundary validation. Use when asked for service virtualization, WireMock stubs, API mocks, dependency simulation, latency or fault injection, or sandbox replacement.",
+      "category": "infrastructure",
+      "version": "1.0.0"
+    },
+    {
+      "name": "test-data-management",
+      "path": "skills/test-data-management",
+      "description": "Designs synthetic fixtures, factories, seeded datasets, and cleanup workflows when users say \"create test data\", \"fix fixture collisions\", \"manage test data\", or \"sanitize a test dataset\".",
+      "category": "infrastructure",
+      "version": "1.0.0"
+    },
+    {
+      "name": "test-environments",
+      "path": "skills/test-environments",
+      "description": "Provisions, validates, and resets reproducible test environments when users say \"set up a test environment\", \"diagnose environment drift\", \"add readiness checks\", or \"manage ephemeral QA stacks\".",
+      "category": "infrastructure",
+      "version": "1.0.0"
+    },
+    {
+      "name": "coverage-analysis",
+      "path": "skills/coverage-analysis",
+      "description": "Analyzes requirement, risk, code, test, platform, and runtime coverage to locate decision-relevant gaps using traceability and report provenance when asked for a coverage audit, code-coverage interpretation, untested requirements, regression gap analysis, or a coverage improvement plan.",
+      "category": "metrics",
+      "version": "1.0.0"
+    },
+    {
+      "name": "quality-dashboards",
+      "path": "skills/quality-dashboards",
+      "description": "Designs and validates role-focused quality dashboards that turn governed metrics and current evidence into visible decisions, exceptions, trends, and drill-downs when asked to build a QA dashboard, improve release-health reporting, visualize test status, or create stakeholder quality reporting.",
+      "category": "metrics",
+      "version": "1.0.0"
+    },
+    {
+      "name": "quality-metrics",
+      "path": "skills/quality-metrics",
+      "description": "Defines, validates, and interprets decision-oriented quality metrics with explicit formulas, denominators, windows, segmentation, provenance, and limitations when asked for QA KPIs, test effectiveness measures, defect trends, release quality metrics, or help understanding a quality number.",
+      "category": "metrics",
+      "version": "1.0.0"
+    },
+    {
+      "name": "compliance-testing",
+      "path": "skills/compliance-testing",
+      "description": "Verifies engineering behavior behind privacy, consent, accessibility commitments, retention, and disclosure requirements, producing reviewable evidence for qualified compliance owners. Use when asked about GDPR/CMP testing, cookie consent, privacy checks, or regulatory test evidence.",
+      "category": "process",
+      "version": "1.0.0"
+    },
+    {
+      "name": "defect-reporting",
+      "path": "skills/defect-reporting",
+      "description": "Turns observed failures into precise defect reports with severity, impact, minimal reproduction, environment, evidence, regression status, and stakeholder communication. Use when asked to write a bug report, document a defect, or escalate a quality issue.",
+      "category": "process",
+      "version": "1.0.0"
+    },
+    {
+      "name": "qa-onboarding",
+      "path": "skills/qa-onboarding",
+      "description": "Onboards a QA engineer to an existing codebase through a 30-day plan, test architecture audit, ownership map, and first meaningful contributions. Use when asked for QA onboarding, ramp-up, first 30 days, or test architecture review.",
+      "category": "process",
+      "version": "1.0.0"
+    },
+    {
+      "name": "quality-postmortem",
+      "path": "skills/quality-postmortem",
+      "description": "Leads blameless analysis of escaped defects and quality incidents to identify root causes, contributing factors, test gaps, and durable improvements. Use when asked for QA postmortem, escaped bug review, incident learning, or defect prevention actions.",
+      "category": "process",
+      "version": "1.0.0"
+    },
+    {
+      "name": "release-readiness",
+      "path": "skills/release-readiness",
+      "description": "Assesses go/no-go readiness with requirement traceability, gate evidence, defect risk, rollback criteria, staged rollout plans, and sign-off. Use when asked for release readiness, go/no-go, release checklist, or deployment confidence.",
+      "category": "process",
+      "version": "1.0.0"
+    },
+    {
+      "name": "shift-left-testing",
+      "path": "skills/shift-left-testing",
+      "description": "Moves quality activities into requirements, design, development, and pull-request review through testability analysis, acceptance clarification, pairing, and pre-merge gates. Use when asked to shift left, improve testability, or add developer-facing QA practices.",
+      "category": "process",
+      "version": "1.0.0"
+    },
+    {
+      "name": "test-case-management",
+      "path": "skills/test-case-management",
+      "description": "Authors, organizes, imports, and maintains manual and hybrid test cases with traceability, reusable steps, execution records, and suite hygiene. Use when asked for manual test cases, TestRail, Xray, Zephyr, Qase cases, or test documentation.",
+      "category": "process",
+      "version": "1.0.0"
+    },
+    {
+      "name": "test-suite-curation",
+      "path": "skills/test-suite-curation",
+      "description": "Audits regression suites with coverage mapping, duplication analysis, runtime cost, failure history, and ownership evidence to recommend tiering, quarantine, automation transfer, or retirement. Use when asked to prune tests, audit suite health, or reduce CI time.",
+      "category": "process",
+      "version": "1.0.0"
+    },
+    {
+      "name": "observability-testing",
+      "path": "skills/observability-testing",
+      "description": "Turns traces, logs, metrics, and production error signatures into test hypotheses, regression assertions, and instrumentation checks. Use when asked for trace-based testing, OpenTelemetry validation, or production-informed regression tests.",
+      "category": "production",
+      "version": "1.0.0"
+    },
+    {
+      "name": "production-testing",
+      "path": "skills/production-testing",
+      "description": "Plans authorized production validation with feature flags, canary or progressive rollout, guardrail metrics, smoke tests, and rollback criteria. Use when asked about canary testing, feature-flag validation, production smoke tests, or staged rollout checks.",
+      "category": "production",
+      "version": "1.0.0"
+    },
+    {
+      "name": "synthetic-monitoring",
+      "path": "skills/synthetic-monitoring",
+      "description": "Designs scheduled probes for critical journeys with alert thresholds, SLA tracking, safe synthetic data, and actionable failure diagnostics. Use when asked about synthetic monitoring, uptime checks, scheduled browser probes, or post-deploy validation.",
+      "category": "production",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ai-system-testing",
+      "path": "skills/ai-system-testing",
+      "description": "Tests LLM and AI product features for task success, groundedness, consistency, tool safety, privacy, injection resistance, and regression behavior using bounded evaluation datasets. Use when asked to evaluate an LLM feature, AI assistant, RAG system, or agentic workflow.",
+      "category": "advanced",
+      "version": "1.0.0"
+    },
+    {
+      "name": "chaos-testing",
+      "path": "skills/chaos-testing",
+      "description": "Plans and evaluates authorized, bounded resilience experiments when users say \"plan a chaos experiment\", \"test dependency latency recovery\", or \"run a safe game day with abort and rollback criteria\".",
+      "category": "advanced",
+      "version": "1.0.0"
+    },
+    {
+      "name": "test-migration",
+      "path": "skills/test-migration",
+      "description": "Migrates test suites incrementally between frameworks while preserving behavior, coverage, runtime, reporting, and CI gates. Use when asked to migrate Selenium, Cypress, Jest, Mocha, or Protractor tests to another stack.",
+      "category": "advanced",
+      "version": "1.0.0"
+    }
+  ]
+}
